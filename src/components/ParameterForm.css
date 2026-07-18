@@ -1,0 +1,52 @@
+.card-title {
+  color: white;
+  font-size: 1.1rem;
+  margin-bottom: 18px;
+}
+
+.form-grid {
+  display: grid;
+  gap: 18px;
+}
+
+.form-row {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.input-box {
+  flex: 1;
+  min-width: 180px;
+  display: flex;
+  flex-direction: column;
+}
+
+.input-box label {
+  color: #a0a8c3;
+  font-size: 0.85rem;
+  margin-bottom: 6px;
+}
+
+.submit-btn {
+  width: 100%;
+  margin-top: 20px;
+  background: linear-gradient(90deg, #ff7a18, #ff9a44);
+  border: none;
+  padding: 15px;
+  border-radius: 10px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: filter 0.2s ease;
+}
+
+.submit-btn:hover:not(:disabled) {
+  filter: brightness(1.05);
+}
+
+.submit-btn:disabled {
+  opacity: 0.75;
+  cursor: not-allowed;
+  background: #444;
+}
