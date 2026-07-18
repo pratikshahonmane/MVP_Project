@@ -65,8 +65,11 @@ const RiskResultPanel = ({ result, formData, getRiskColor, getDynamicExplanation
         </>
       ) : (
         <div className="empty-result">
-          <div className="empty-icon">🔍</div>
-          <p>Awaiting transaction data...</p>
+          <div className="empty-icon">🔬</div>
+          <h3 className="empty-title">Ready to Analyze</h3>
+          <p className="empty-desc">
+            Fill in the transaction details and click "Analyze Transaction" to see AI-powered risk assessment
+          </p>
         </div>
       )}
     </div>

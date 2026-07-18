@@ -102,6 +102,18 @@
   margin-bottom: 10px;
 }
 
+.empty-title {
+  color: #fff;
+  font-size: 1.3rem;
+  margin: 0 0 10px;
+}
+
+.empty-desc {
+  max-width: 260px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
 .recommendation-box {
   margin-top: 20px;
   padding: 12px;
